@@ -44,11 +44,11 @@ will not prove a model right or wrong; the aim is to evaluate how its prediction
 | 7 | 17 Oct | Bournemouth       | A | L                | L             | 1 - 2           | 0 - 2        | Yes                         |
 | 8 | 24 Oct | Leeds             | H | L                | D             | 0 - 1           | 0 - 0        | No                          |
 | 9 | 31 Oct | Coventry City     | A | L                | L             | 0 - 1           | 1 - 3        | Yes                         |
-| 10 | 7 Nov | Chelsea           | H | L                |               | 1 - 2           |              |                             |
-| 11 | 21 Nov | Aston Villa       | A | L                |               | 0 - 1           |              |                             |
-| 12 | 28 Nov | Tottenham         | H | W                |               | 1 - 0           |              |                             |
-| 13 | 2 Dec | Liverpool         | A | L                |               | 1 - 2           |              |                             |
-| 14 | 5 Dec | Newcastle United  | A | L                |               | 0 - 1           |              |                             |
+| 10 | 7 Nov | Chelsea           | H | L                | W             | 1 - 2           | 0 - 1        | No                          |
+| 11 | 21 Nov | Aston Villa       | A | L                | D             | 0 - 1           | 0 - 0        | No                          |
+| 12 | 28 Nov | Tottenham         | H | W                | L             | 1 - 0           | 0 - 2        | No                          |
+| 13 | 2 Dec | Liverpool         | A | L                | L             | 1 - 2           | 1 - 2        | Yes                         |
+| 14 | 5 Dec | Newcastle United  | A | L                | W             | 0 - 1           | 1 - 0        | No                          |
 | 15 | 12 Dec | Nottingham Forest | H | W                |               | 1 - 0           |              |                             |
 | 16 | 19 Dec | Crystal Palace    | H | L                |               | 1 - 2           |              |                             |
 | 17 | 26 Dec | Everton           | A | L                |               | 0 - 1           |              |                             |
